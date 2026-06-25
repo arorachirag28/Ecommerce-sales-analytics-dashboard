@@ -1,0 +1,109 @@
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+legend {
+  margin-bottom: 7px;
+  color: rgba(255, 255, 255, .44);
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .9px;
+}
+
+.check-group {
+  display: grid;
+  gap: 3px;
+  padding: 5px;
+  background: rgba(255, 255, 255, .025);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 11px;
+}
+
+.check-group.compact {
+  grid-template-columns: 1fr 1fr;
+}
+
+.check-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 7px;
+  color: rgba(255, 255, 255, .52);
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.check-option:hover,
+.check-option:has(input:checked) {
+  background: rgba(255, 255, 255, .055);
+  color: #fff;
+}
+
+.check-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: auto;
+}
+
+.check-mark {
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, .025);
+}
+
+.check-option input:checked + .check-mark {
+  border-color: #7186ff;
+  background: linear-gradient(135deg, #6279f9, #8b63f3);
+  box-shadow: 0 3px 10px rgba(98, 121, 249, .28);
+}
+
+.check-option input:checked + .check-mark::after {
+  content: "✓";
+  color: #fff;
+  font-size: 9px;
+  line-height: 1;
+}
+
+.recruiter-note {
+  margin-top: 14px;
+  padding: 20px 22px;
+  border: 1px solid #dfe4f3;
+  background: linear-gradient(120deg, #f5f7ff, #fff);
+  border-radius: 16px;
+}
+
+.recruiter-note span {
+  display: block;
+  color: #4f6df5;
+  font-size: 8px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.recruiter-note b {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.recruiter-note p {
+  margin: 5px 0 0;
+  color: #8a909d;
+  font-size: 9px;
+}
